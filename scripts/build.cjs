@@ -16,7 +16,7 @@ for (const screen of screens) {
     new RegExp(`(<a\\b[^>]*data-nav="${screen.key}"[^>]*)(>)`),
     '$1 class="active" aria-current="page"$2'
   );
-  const css = ['base', ...(screen.css ? ['pages/' + screen.css] : []), 'responsive', 'interacciones'];
+  const css = ['base', ...(screen.css ? ['pages/' + screen.css] : []), 'responsive', 'interacciones', 'fotografias'];
   const js = ['site', ...(screen.js ? [screen.js] : [])];
   const html = `<!doctype html>
 <html lang="es">

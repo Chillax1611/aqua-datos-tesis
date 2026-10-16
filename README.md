@@ -67,7 +67,9 @@ En las fuentes HTML, `{{root}}` representa la ruta relativa a la carpeta princip
 - Perfiles Estudiante, Gestor del agua y Ciudadanía, con enlaces relacionados.
 - Menú móvil, enlace para saltar al contenido y respeto por la preferencia de movimiento reducido.
 
-Las ilustraciones SVG permanecen en el HTML para conservar sus etiquetas accesibles, colores y referencias internas. No hay fuentes, imágenes ni librerías que deban descargarse.
+Las fotografías de Inicio, Investigación e Impacto se guardan en `assets/images`, con sus fuentes y licencias en `CREDITOS.md`. Las fotos de Unsplash tienen versiones WebP de 600 y 1200 píxeles para ajustar la descarga al tamaño de pantalla. Los créditos también se muestran junto a cada foto. Son imágenes de contexto, no fotografías documentales del estudio.
+
+El símbolo de la marca y el gráfico conceptual del panel permanecen como SVG. Todos los recursos que necesita la web se sirven desde el propio proyecto.
 
 ## Adaptación posterior a WordPress
 
