@@ -1,0 +1,125 @@
+.impact-hero-inner {
+  min-height:340px
+}
+
+.impact-symbol span {
+  bottom:2px;
+  white-space:nowrap
+}
+
+.impact-lead {
+  background:var(--paper)
+}
+
+.impact-new-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px
+}
+
+.impact-new-card {
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:21px;
+  padding:31px 32px;
+  min-height:244px
+}
+
+.impact-glyph {
+  width:47px;
+  height:47px;
+  border-radius:14px;
+  background:var(--light);
+  color:var(--teal);
+  display:grid;
+  place-items:center;
+  font-size:25px
+}
+
+.impact-no {
+  display:block;
+  margin:20px 0 4px;
+  font-weight:800;
+  color:var(--teal);
+  font-size:12px;
+  letter-spacing:.08em
+}
+
+.impact-new-card h3 {
+  font-size:21px;
+  margin:7px 0 9px
+}
+
+.impact-new-card p {
+  font-size:16px
+}
+
+.beneficiary-section {
+  padding:63px 0;
+  background:var(--light)
+}
+
+.beneficiary-section h2 {
+  margin:9px 0 25px
+}
+
+.benefit-v3 {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px
+}
+
+.benefit-v3 article {
+  padding:28px;
+  background:#fff;
+  border-radius:20px
+}
+
+.benefit-label {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--teal)
+}
+
+.benefit-label span {
+  background:var(--light);
+  border-radius:10px;
+  padding:7px;
+  font-size:13px
+}
+
+.benefit-v3 h3 {
+  margin:17px 0 8px;
+  font-size:20px
+}
+
+.value-bridge {
+  border-radius:24px;
+  padding:44px;
+  background:var(--navy);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px
+}
+
+.value-bridge .eyebrow {
+  color:var(--mint)
+}
+
+.value-bridge h2 {
+  margin:12px 0;
+  color:#fff;
+  font-size:31px
+}
+
+.value-bridge p {
+  color:#d5e9ee;
+  max-width:780px
+}
+
+.impact-footnote {
+  font-size:12px;
+  margin-top:20px
+}

@@ -1,0 +1,19 @@
+# Dependencias y archivos generados
+node_modules/
+dist/
+.vercel/
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Registros, respaldos y archivos del sistema
+*.log
+*.backup-*
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini

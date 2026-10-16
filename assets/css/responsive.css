@@ -1,0 +1,139 @@
+@media(max-width:1000px) {
+  .inner-hero,.impact-hero-inner {
+    grid-template-columns:1.2fr .8fr
+  }
+  .research-grid.refined {
+    gap:22px
+  }
+  .research-objectives {
+    gap:10px
+  }
+  .method-timeline {
+    grid-template-columns:repeat(2,1fr)
+  }
+  .visual-section {
+    grid-template-columns:1.2fr .8fr
+  }
+  .workspace-heading {
+    align-items:flex-start
+  }
+  .impact-new-card {
+    padding:24px
+  }
+}
+
+@media(max-width:760px) {
+  .inner-hero,.impact-hero-inner,.research-grid.refined,.concept-layout,.research-objectives,.impact-new-grid,.benefit-v3,.visual-section,.filter-fields,.kpi-row {
+    grid-template-columns:1fr
+  }
+  .inner-hero,.impact-hero-inner {
+    padding-block:35px;
+    gap:18px
+  }
+  .research-hero-art,.impact-symbol {
+    display:none
+  }
+  .section-hero h1 {
+    font-size:38px
+  }
+  .research-copy {
+    padding:0
+  }
+  .research-metadata {
+    padding:21px
+  }
+  .meta-entry {
+    flex-direction:column;
+    gap:3px
+  }
+  .research-objectives .numbered-card {
+    min-height:0
+  }
+  .method-timeline {
+    grid-template-columns:1fr
+  }
+  .bridge-callout,.value-bridge {
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px
+  }
+  .bridge-callout .button,.value-bridge .button {
+    width:100%
+  }
+  .formula-display {
+    font-size:26px
+  }
+  .frac {
+    font-size:18px
+  }
+  .indicators-intro {
+    padding:34px 0 25px
+  }
+  .intro-flex,.workspace-heading,.filter-title,.comparison-preview {
+    flex-direction:column;
+    align-items:flex-start
+  }
+  .intro-flex {
+    gap:15px
+  }
+  .prototype-flag,.powerbi-chip {
+    white-space:normal
+  }
+  .analytics-workspace {
+    padding:18px
+  }
+  .visual-section {
+    gap:13px
+  }
+  .chart-header {
+    flex-direction:column
+  }
+  .reading-panel {
+    padding:21px
+  }
+  .analysis-tabs {
+    overflow-x:auto;
+    white-space:nowrap
+  }
+  .analysis-tabs button {
+    flex:0 0 auto;
+    font-size:12px
+  }
+  .primary-chart {
+    padding:18px
+  }
+  .impact-symbol {
+    display:none
+  }
+  .beneficiary-section {
+    padding:44px 0
+  }
+  .benefit-v3 article {
+    padding:23px
+  }
+  .impact-new-card {
+    min-height:0
+  }
+  .value-bridge h2 {
+    font-size:24px
+  }
+}
+
+@media(max-width:760px) {
+  .section-head {
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px
+  }
+  .section-head h2 {
+    max-width:100%
+  }
+  .research-hero .section-head p,.impact-lead .section-head p {
+    max-width:100%
+  }
+}
+
+.home-context .quick:hover {
+  transform:none;
+  box-shadow:none
+}

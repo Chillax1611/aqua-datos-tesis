@@ -1,0 +1,25 @@
+name: Comprobar maquetado
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generar, comprobar y preparar despliegue
+        run: npm run build:deploy
+      - name: Comprobar que los HTML versionados están actualizados
+        run: git diff --exit-code -- index.html pages/

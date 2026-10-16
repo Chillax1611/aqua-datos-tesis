@@ -1,0 +1,11 @@
+{
+  "name": "aqua-datos-maquetado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maquetado estático de AQUA · DATOS, organizado por pantallas y recursos compartidos.",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "check": "node scripts/check.cjs",
+    "build:deploy": "node scripts/build.cjs && node scripts/check.cjs && node scripts/export.cjs"
+  }
+}

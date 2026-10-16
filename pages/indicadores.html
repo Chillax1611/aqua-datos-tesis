@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AQUA · DATOS: plataforma conceptual para comprender los patrones de consumo de agua potable en poblaciones del Ecuador.">
+    <title>AQUA · DATOS — Indicadores</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/pages/indicadores.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/interacciones.css">
+    <script src="../assets/js/site.js" defer></script>
+    <script src="../assets/js/indicadores.js" defer></script>
+  </head>
+  <body data-page="indicadores">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="bar">
+      <div class="bar-inner wide">
+        <div aria-label="Aqua Datos, investigación UNACH" class="brand">
+          <div class="brand-mark">
+            <svg fill="none" height="27" viewBox="0 0 24 24" width="27">
+              <path d="M12 1C9 6 4 11 4 15a8 8 0 0016 0c0-4-5-9-8-14z" stroke="white" stroke-width="1.6">
+              </path>
+              <path d="M8 17c1 2 3 3 5 3" stroke="white" stroke-linecap="round">
+              </path>
+            </svg>
+          </div>
+          <div>
+            <strong>
+              AQUA · DATOS
+            </strong>
+            <small>
+              Investigación UNACH
+            </small>
+          </div>
+        </div>
+        <button aria-expanded="false" aria-label="Mostrar navegación" class="mobile-toggle" id="mobile-nav-toggle" aria-controls="nav" type="button">
+          ☰ Menú
+        </button>
+        <nav aria-label="Secciones principales" class="nav" id="nav">
+          <a data-nav="inicio" href="../index.html">
+            Inicio
+          </a>
+          <a data-nav="investigacion" href="../pages/investigacion.html">
+            Investigación
+          </a>
+          <a data-nav="indicadores" href="../pages/indicadores.html" class="active" aria-current="page">
+            Indicadores
+          </a>
+          <a data-nav="impacto" href="../pages/impacto.html">
+            Impacto
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" tabindex="-1">
+      <section aria-label="Indicadores" class="page-content" id="indicadores">
+        <div class="indicators-intro">
+          <div class="wide intro-flex">
+            <div>
+              <span class="eyebrow">
+                02 / INDICADORES
+              </span>
+              <h1>
+                Del registro al conocimiento.
+              </h1>
+              <p>
+                Un espacio diseñado para explorar, contrastar e interpretar indicadores del consumo de agua potable.
+              </p>
+            </div>
+            <span class="prototype-flag">
+              <span class="flag-dot">
+              </span>
+              Maquetado · Datos no conectados
+            </span>
+          </div>
+        </div>
+        <div class="dash-section">
+          <div class="wide">
+            <div class="analytics-workspace">
+              <div class="workspace-heading">
+                <div>
+                  <span class="eyebrow">
+                    EXPLORADOR DE DATOS
+                  </span>
+                  <h2>
+                    Panel de análisis
+                  </h2>
+                  <p>
+                    Los controles muestran cómo se organizará la consulta una vez integrada la base de datos.
+                  </p>
+                </div>
+                <div class="powerbi-chip" title="Integración prevista, no implementada">
+                  Integración Power BI prevista ↗
+                </div>
+              </div>
+              <div class="filter-wrap">
+                <div class="filter-title">
+                  <span>
+                    PARÁMETROS DE CONSULTA
+                  </span>
+                  <small>
+                    Estado: vista conceptual
+                  </small>
+                </div>
+                <div class="filter-fields">
+                  <div class="field">
+                    <label for="v3-pop">
+                      POBLACIÓN
+                    </label>
+                    <select id="v3-pop">
+                      <option value="none">
+                        Seleccionar población
+                      </option>
+                      <option value="demo-a">
+                        Población demostrativa A
+                      </option>
+                      <option value="demo-b">
+                        Población demostrativa B
+                      </option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="v3-metric">
+                      INDICADOR
+                    </label>
+                    <select id="v3-metric">
+                      <option value="kh">
+                        Coeficiente máximo horario (Kh)
+                      </option>
+                      <option value="mean">
+                        Caudal medio
+                      </option>
+                      <option value="max">
+                        Caudal máximo horario
+                      </option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="v3-compare">
+                      COMPARACIÓN
+                    </label>
+                    <select id="v3-compare">
+                      <option value="none">
+                        Sin comparación
+                      </option>
+                      <option value="compare">
+                        Vista comparativa demostrativa
+                      </option>
+                    </select>
+                  </div>
+                </div>
+                <p aria-live="polite" class="filter-caption" id="v3-filter-message">
+                  Selecciona opciones para previsualizar la interfaz. No se recuperan resultados reales.
+                </p>
+              </div>
+              <div class="kpi-row">
+                <div class="kpi">
+                  <div class="kpi-icon">
+                    ≈
+                  </div>
+                  <div class="kpi-term">
+                    <span>
+                      Coeficiente Kh
+                    </span>
+                    <button class="term-help" type="button" aria-label="¿Qué significa Coeficiente Kh?" aria-expanded="false" aria-controls="term-help-0">
+                      ?
+                    </button>
+                  </div>
+                  <p class="term-description" id="term-help-0" hidden>
+                    Indica cuánto aumenta el consumo en la hora de mayor demanda respecto al promedio. Un valor más alto representa una diferencia mayor entre ambos.
+                  </p>
+                  <strong>
+                    —
+                  </strong>
+                  <small>
+                    Pendiente de datos verificados
+                  </small>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-icon">
+                    ↘
+                  </div>
+                  <div class="kpi-term">
+                    <span>
+                      Caudal medio
+                    </span>
+                    <button class="term-help" type="button" aria-label="¿Qué significa Caudal medio?" aria-expanded="false" aria-controls="term-help-1">
+                      ?
+                    </button>
+                  </div>
+                  <p class="term-description" id="term-help-1" hidden>
+                    Es la cantidad de agua que pasa por un punto por unidad de tiempo, expresada como promedio durante el período estudiado.
+                  </p>
+                  <strong>
+                    —
+                  </strong>
+                  <small>
+                    Valor y unidad a validar
+                  </small>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-icon">
+                    ⌁
+                  </div>
+                  <div class="kpi-term">
+                    <span>
+                      Caudal máximo horario
+                    </span>
+                    <button class="term-help" type="button" aria-label="¿Qué significa Caudal máximo horario?" aria-expanded="false" aria-controls="term-help-2">
+                      ?
+                    </button>
+                  </div>
+                  <p class="term-description" id="term-help-2" hidden>
+                    Es el mayor caudal promedio registrado en un intervalo de una hora dentro del período estudiado. Ayuda a identificar la mayor demanda horaria.
+                  </p>
+                  <strong>
+                    —
+                  </strong>
+                  <small>
+                    Valor y unidad a validar
+                  </small>
+                </div>
+              </div>
+              <div aria-label="Visualizaciones de ejemplo" class="analysis-tabs" role="tablist">
+                <button aria-selected="true" class="active" data-analysis-tab="curva" role="tab" type="button">
+                  Consumo horario
+                </button>
+                <button aria-selected="false" data-analysis-tab="kh" role="tab" type="button">
+                  Coeficiente Kh
+                </button>
+                <button aria-selected="false" data-analysis-tab="comparar" role="tab" type="button">
+                  Comparación
+                </button>
+              </div>
+              <div class="visual-section">
+                <div class="primary-chart">
+                  <div class="chart-header">
+                    <div>
+                      <span class="eyebrow" id="v3-chart-eyebrow">
+                        PATRÓN HORARIO
+                      </span>
+                      <h3 id="v3-chart-heading">
+                        Variación ilustrativa del consumo
+                      </h3>
+                    </div>
+                    <span class="sample-tag">
+                      DATOS FICTICIOS
+                    </span>
+                  </div>
+                  <div class="chart-visual" id="v3-graph-area">
+                    <svg aria-label="Gráfico ilustrativo de variación horaria, sin datos reales" role="img" viewBox="0 0 740 245">
+                      <defs>
+                        <linearGradient id="v3-area" x1="0" x2="0" y1="0" y2="1">
+                          <stop stop-color="#0B839F" stop-opacity=".23">
+                          </stop>
+                          <stop offset="1" stop-color="#0B839F" stop-opacity="0">
+                          </stop>
+                        </linearGradient>
+                      </defs>
+                      <g stroke="#DCE8ED" stroke-dasharray="3 8" stroke-width="1">
+                        <path d="M45 45H718M45 93H718M45 141H718M45 189H718">
+                        </path>
+                      </g>
+                      <path d="M45 12V195H720" fill="none" stroke="#AABFC8">
+                      </path>
+                      <path d="M46 159C94 165 121 147 162 130S219 69 251 77 297 146 341 139 411 88 448 96 503 150 543 121 597 62 636 75 690 127 717 119L717 195H46Z" fill="url(#v3-area)">
+                      </path>
+                      <path d="M46 159C94 165 121 147 162 130S219 69 251 77 297 146 341 139 411 88 448 96 503 150 543 121 597 62 636 75 690 127 717 119" fill="none" stroke="#0B839F" stroke-linecap="round" stroke-width="4">
+                      </path>
+                      <g fill="#607785" font-family="Arial" font-size="13">
+                        <text x="43" y="229">
+                          00 h
+                        </text>
+                        <text x="188" y="229">
+                          06 h
+                        </text>
+                        <text x="358" y="229">
+                          12 h
+                        </text>
+                        <text x="524" y="229">
+                          18 h
+                        </text>
+                        <text x="682" y="229">
+                          24 h
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+                  <p class="chart-disclaimer" id="v3-chart-note">
+                    La curva es únicamente un ejemplo gráfico y no representa datos reales de consumo.
+                  </p>
+                </div>
+                <aside class="reading-panel">
+                  <div class="reading-top">
+                    <span class="eyebrow">
+                      GUÍA DE INTERPRETACIÓN
+                    </span>
+                    <h3>
+                      ¿Qué permite analizar?
+                    </h3>
+                    <p>
+                      Un espacio que prioriza la lectura del dato y la comparación, no solamente su visualización.
+                    </p>
+                  </div>
+                  <ul>
+                    <li>
+                      <span>
+                        01
+                      </span>
+                      Patrones horarios por población
+                    </li>
+                    <li>
+                      <span>
+                        02
+                      </span>
+                      Variaciones del coeficiente Kh
+                    </li>
+                    <li>
+                      <span>
+                        03
+                      </span>
+                      Comparaciones entre poblados
+                    </li>
+                    <li>
+                      <span>
+                        04
+                      </span>
+                      Referencias normativas del proyecto
+                    </li>
+                  </ul>
+                </aside>
+              </div>
+              <div class="comparison-preview">
+                <div>
+                  <h3>
+                    Comparación entre poblaciones
+                  </h3>
+                  <p>
+                    Sección prevista para contrastar resultados disponibles en la base consolidada.
+                  </p>
+                </div>
+                <span>
+                  Sin resultados cargados
+                </span>
+              </div>
+              <div class="table-frame">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>
+                        Población
+                      </th>
+                      <th>
+                        Coeficiente Kh
+                      </th>
+                      <th>
+                        Caudal medio
+                      </th>
+                      <th>
+                        Estado
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        Datos aún no vinculados
+                      </td>
+                      <td>
+                        —
+                      </td>
+                      <td>
+                        —
+                      </td>
+                      <td>
+                        <span class="row-status">
+                          Pendiente
+                        </span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="dataset-note">
+                <div class="note-bulb">
+                  i
+                </div>
+                <div>
+                  <strong>
+                    Sobre los datos de este prototipo
+                  </strong>
+                  <p>
+                    La composición es una propuesta de UI. La selección final de filtros, cálculos y gráficos dependerá del inventario y validación de los archivos Excel/CSV del proyecto. Power BI será integrado conforme al alcance técnico de la tesis.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bottom">
+      <div class="wide">
+        <span>
+          UNACH · Carrera de Tecnologías de la Información
+        </span>
+        <span>
+          Maquetado conceptual v2 · 2026 · No representa la aplicación final
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>
