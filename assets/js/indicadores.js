@@ -137,7 +137,7 @@
   controls.province.addEventListener('change',()=>{controls.canton.value='';refreshCantons();});
   controls.canton.addEventListener('change',refreshPopulations);
   for(const control of [controls.population,controls.start,controls.end,controls.compare,controls.metric,controls.guides])control.addEventListener('change',update);
-  $('reset-filters').addEventListener('click',()=>{controls.province.value='';controls.canton.value='';controls.start.value='1';controls.end.value='24';controls.compare.value='';controls.metric.value='kh';controls.guides.checked=true;refreshCantons();});
+  $('reset-filters').addEventListener('click',()=>{controls.province.value='';controls.canton.value='';controls.population.value='';controls.start.value='1';controls.end.value='24';controls.compare.value='';controls.metric.value='kh';controls.guides.checked=true;refreshCantons();});
   $('download-data').addEventListener('click',()=>{
     const blob=new Blob([model.csv(selected,Number(controls.start.value),Number(controls.end.value))],{type:'text/csv;charset=utf-8'});
     const url=URL.createObjectURL(blob),link=document.createElement('a');

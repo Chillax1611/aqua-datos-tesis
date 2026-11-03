@@ -74,6 +74,7 @@ elements['show-guides'].checked=false;elements['show-guides'].change('');
 assert(!elements['kh-chart'].innerHTML.includes('Referencia Kh'));
 elements['reset-filters'].click();
 assert.equal(elements['hour-start'].value,'1');assert.equal(elements['hour-end'].value,'24');
+assert.equal(elements['selected-name'].textContent,'Red Carmen');
 elements['province-filter'].change('PICHINCHA');elements['population-filter'].change('kh-76');
 assert(elements['consumption-chart'].innerHTML.includes('No hay una serie'));
 assert.equal(elements['kpi-mean'].textContent,'—');
