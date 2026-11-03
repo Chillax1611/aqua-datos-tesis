@@ -62,10 +62,12 @@ En las fuentes HTML, `{{root}}` representa la ruta relativa a la carpeta princip
 ## Interacciones conservadas
 
 - Metodología con cuatro pasos desplegables nativos.
-- Ayudas de indicadores que se abren al pulsar `?` y se cierran también con Escape.
-- Pestañas y filtros conceptuales sin conexión a datos reales.
+- Panel de indicadores con series reales del Excel, filtros de provincia, cantón y red, e intervalo H01–H24.
+- Curvas de consumo y Kh original, KPIs de la selección, comparación entre dos localidades, mapa de calor Kh, tabla y exportación CSV.
 - Perfiles Estudiante, Gestor del agua y Ciudadanía, con enlaces relacionados.
 - Menú móvil, enlace para saltar al contenido y respeto por la preferencia de movimiento reducido.
+
+La fuente y las correspondencias del panel están documentadas en `docs/datos-indicadores.md`. El Kh corregido, el consumo por estrato y el alcance poblacional del consumo siguen pendientes de validación. Los avisos aparecen en la interfaz. Los datos agregados se cargan desde `assets/data/indicadores-data.js`, sin publicar el Excel original.
 
 Las fotografías de Inicio, Investigación e Impacto se guardan en `assets/images`, con sus fuentes y licencias en `CREDITOS.md`. Las fotos de Unsplash tienen versiones WebP de 600 y 1200 píxeles para ajustar la descarga al tamaño de pantalla. Los créditos también se muestran junto a cada foto. Son imágenes de contexto, no fotografías documentales del estudio.
 

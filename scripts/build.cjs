@@ -16,8 +16,8 @@ for (const screen of screens) {
     new RegExp(`(<a\\b[^>]*data-nav="${screen.key}"[^>]*)(>)`),
     '$1 class="active" aria-current="page"$2'
   );
-  const css = ['base', ...(screen.css ? ['pages/' + screen.css] : []), 'responsive', 'interacciones', 'fotografias'];
-  const js = ['site', ...(screen.js ? [screen.js] : [])];
+  const css = ['base', ...(screen.css ? ['pages/' + screen.css] : []), 'responsive', 'interacciones', 'fotografias', ...(screen.key === 'indicadores' ? ['panel'] : [])];
+  const js = ['site', ...(screen.key === 'indicadores' ? ['indicadores-model'] : []), ...(screen.js ? [screen.js] : [])];
   const html = `<!doctype html>
 <html lang="es">
   <head>
@@ -26,7 +26,7 @@ for (const screen of screens) {
     <meta name="description" content="AQUA · DATOS: plataforma conceptual para comprender los patrones de consumo de agua potable en poblaciones del Ecuador.">
     <title>AQUA · DATOS — ${screen.title}</title>
 ${css.map(file => `    <link rel="stylesheet" href="${prefix}assets/css/${file}.css">`).join('\n')}
-${js.map(file => `    <script src="${prefix}assets/js/${file}.js" defer></script>`).join('\n')}
+${screen.key === 'indicadores' ? `    <script src="${prefix}assets/data/indicadores-data.js" defer></script>\n` : ''}${js.map(file => `    <script src="${prefix}assets/js/${file}.js" defer></script>`).join('\n')}
   </head>
   <body data-page="${screen.key}">
     <a class="skip-link" href="#contenido">Saltar al contenido</a>

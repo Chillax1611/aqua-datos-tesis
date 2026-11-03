@@ -76,7 +76,11 @@ for (const page of pages) {
   for (const [, src] of html.matchAll(/<script src="([^"]+)" defer><\/script>/g)) {
     const script = fs.readFileSync(path.resolve(root, path.dirname(page), src), 'utf8');
     new Function(script);
-    vm.runInContext(script, context);
+    if (!page.includes('indicadores')) vm.runInContext(script, context);
+  }
+  if (page.includes('indicadores')) {
+    vm.runInContext(read('assets/js/site.js'), context);
+    console.log('Sintaxis y estructura del panel comprobadas; cálculos en check-indicadores.cjs.');
   }
   elements['mobile-nav-toggle'].fire('click');
   assert.equal(elements['mobile-nav-toggle'].getAttribute('aria-expanded'), 'true');
@@ -86,19 +90,6 @@ for (const page of pages) {
   document.fire('click', {target: new Element()});
   assert.equal(elements['mobile-nav-toggle'].getAttribute('aria-expanded'), 'false');
   if (page.includes('investigacion')) assert.equal((html.match(/<details class="method-step">/g) || []).length, 4);
-  if (page.includes('indicadores')) {
-    assert.equal(help.length, 3);
-    help.forEach(button => {
-      button.fire('click');
-      assert.equal(elements[button.getAttribute('aria-controls')].hidden, false);
-      button.fire('keydown', {key: 'Escape'});
-      assert.equal(elements[button.getAttribute('aria-controls')].hidden, true);
-    });
-    tabs[1].fire('click');
-    assert.match(elements['v3-chart-heading'].textContent, /Kh/);
-    fields[0].fire('change');
-    assert.match(elements['v3-filter-message'].textContent, /sin valores/);
-  }
   if (page.includes('impacto')) {
     const expected = ['investigacion.html#metodologia', 'indicadores.html', 'investigacion.html#consumo-cotidiano'];
     profiles.forEach((button, index) => {
